@@ -1,0 +1,15 @@
+{
+  "id": "SurveyingIt",
+  "name": "Surveying It",
+  "display_name": "Surveying It",
+  "author": ["Scrap"],
+  "description": "Go to gqa7.com! (LOCALIZATION UPDATE)",
+  "prefix": "survey",
+  "prefixcomment":"ABOVE PREFIX IS ADDED TO E.G. LOCALIZATION!",
+  "main_file": "SurveyingIt.lua",
+  "priority": 0,
+  "badge_colour": "677CFF",
+  "badge_text_colour": "FF6A54",
+  "version": "1.0.1",
+  "dependencies": ["Steamodded (>=1.0.0~BETA-0614a)"]
+}
