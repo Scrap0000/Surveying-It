@@ -41,7 +41,7 @@ SMODS.Joker{
         end
     end,
 
-    loc_vars = function(self, info_queue, card)          --defines variables to use in the UI. you can use #1# for example to show the chips variable
+    loc_vars = function(self, info_queue, card)
         return { vars =
             {
                 card.ability.extra.xmult,

@@ -17,16 +17,6 @@ return {
                     "Copies ability of",
                     "{C:attention}Joker{} to the left"
                 }
-            },
-
-            j_survey_admin = {
-                name = "ADMIN",
-                text = {
-                    "random survey joker",
-                    "when u select the blind",
-                    "then dies"
-                    -- TODO: better description
-                }
             }
         },
 
